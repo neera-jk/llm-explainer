@@ -1,0 +1,101 @@
+{
+    "key": "mistral-small-24b-2501",
+    "label": "Mistral Small 24B 2501",
+    "family": "mixtral",
+    "params": "23.6B",
+    "source": {
+        "repo": "mistralai/Mistral-Small-24B-Base-2501",
+        "revision": "b0a2e4ed093c26997495ae625528f81ea04b749f"
+    },
+    "model_type": "mistral",
+    "architectures": [
+        "MistralForCausalLM"
+    ],
+    "d_model": 5120,
+    "n_layers": 40,
+    "n_heads": 32,
+    "n_kv_heads": 8,
+    "head_dim": 128,
+    "vocab_size": 131072,
+    "context_length": 32768,
+    "d_ff": 32768,
+    "sliding_window": 0,
+    "d_ff_expert": null,
+    "n_experts": 0,
+    "n_active_experts": 0,
+    "n_shared_experts": 0,
+    "n_dense_layers": 0,
+    "alternating_moe": false,
+    "features": {
+        "attn": "GQA",
+        "norm": "RMSNorm",
+        "ffn": "SwiGLU",
+        "posEncoding": "rope",
+        "hasBias": false,
+        "tiedEmbeddings": false,
+        "qkNorm": false
+    },
+    "tokenizer": {
+        "kind": "byte-level",
+        "prompts": {
+            "The cat sat on": [
+                {
+                    "token": "The",
+                    "id": 1784
+                },
+                {
+                    "token": "cat",
+                    "id": 7990
+                },
+                {
+                    "token": "sat",
+                    "id": 4846
+                },
+                {
+                    "token": "on",
+                    "id": 1408
+                }
+            ],
+            "He used to live under": [
+                {
+                    "token": "He",
+                    "id": 3452
+                },
+                {
+                    "token": "used",
+                    "id": 2434
+                },
+                {
+                    "token": "to",
+                    "id": 1317
+                },
+                {
+                    "token": "live",
+                    "id": 7971
+                },
+                {
+                    "token": "under",
+                    "id": 2425
+                }
+            ],
+            "Once upon a time": [
+                {
+                    "token": "Once",
+                    "id": 23322
+                },
+                {
+                    "token": "upon",
+                    "id": 6610
+                },
+                {
+                    "token": "a",
+                    "id": 1261
+                },
+                {
+                    "token": "time",
+                    "id": 2142
+                }
+            ]
+        }
+    }
+}

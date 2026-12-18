@@ -1,0 +1,38 @@
+{
+    "key": "qwen4-35b-a3b-dspine2-b8",
+    "label": "Qwen4 35B A3B DSpine2 b8",
+    "family": "tencent",
+    "params": "609M",
+    "source": {
+        "repo": "tencent/Qwen4-35B-A3B-DSpine2-b8",
+        "revision": "52c91fbb36fb9e9e6de6300869b931fd9b18c97e"
+    },
+    "model_type": "qwen3",
+    "architectures": [
+        "Qwen4DSpine2DraftModel"
+    ],
+    "d_model": 2048,
+    "n_layers": 5,
+    "n_heads": 16,
+    "n_kv_heads": 2,
+    "head_dim": 256,
+    "vocab_size": 248320,
+    "context_length": 1048576,
+    "d_ff": 6144,
+    "sliding_window": 0,
+    "d_ff_expert": null,
+    "n_experts": 0,
+    "n_active_experts": 0,
+    "n_shared_experts": 0,
+    "n_dense_layers": 0,
+    "alternating_moe": false,
+    "features": {
+        "attn": "GQA",
+        "norm": "RMSNorm",
+        "ffn": "SwiGLU",
+        "posEncoding": "rope",
+        "hasBias": false,
+        "tiedEmbeddings": false,
+        "qkNorm": true
+    }
+}

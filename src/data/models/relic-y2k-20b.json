@@ -1,0 +1,101 @@
+{
+    "key": "relic-y2k-20b",
+    "label": "Relic Y2K 20B",
+    "family": "generalreasoning",
+    "params": "20.4B",
+    "source": {
+        "repo": "GeneralReasoning/Relic-Y2K-20B-Chat",
+        "revision": "cbaa70b4916569483293b65ea74b383b87b7364f"
+    },
+    "model_type": "qwen3",
+    "architectures": [
+        "Y2kSwaForCausalLM"
+    ],
+    "d_model": 4480,
+    "n_layers": 50,
+    "n_heads": 64,
+    "n_kv_heads": 8,
+    "head_dim": 128,
+    "vocab_size": 131072,
+    "context_length": 131072,
+    "d_ff": 22400,
+    "sliding_window": 1024,
+    "d_ff_expert": null,
+    "n_experts": 0,
+    "n_active_experts": 0,
+    "n_shared_experts": 0,
+    "n_dense_layers": 0,
+    "alternating_moe": false,
+    "features": {
+        "attn": "GQA",
+        "norm": "RMSNorm",
+        "ffn": "SwiGLU",
+        "posEncoding": "rope",
+        "hasBias": false,
+        "tiedEmbeddings": false,
+        "qkNorm": true
+    },
+    "tokenizer": {
+        "kind": "byte-level",
+        "prompts": {
+            "The cat sat on": [
+                {
+                    "token": "The",
+                    "id": 1739
+                },
+                {
+                    "token": "cat",
+                    "id": 8180
+                },
+                {
+                    "token": "sat",
+                    "id": 9139
+                },
+                {
+                    "token": "on",
+                    "id": 1404
+                }
+            ],
+            "He used to live under": [
+                {
+                    "token": "He",
+                    "id": 4165
+                },
+                {
+                    "token": "used",
+                    "id": 2202
+                },
+                {
+                    "token": "to",
+                    "id": 1307
+                },
+                {
+                    "token": "live",
+                    "id": 9159
+                },
+                {
+                    "token": "under",
+                    "id": 2134
+                }
+            ],
+            "Once upon a time": [
+                {
+                    "token": "Once",
+                    "id": 34666
+                },
+                {
+                    "token": "upon",
+                    "id": 2903
+                },
+                {
+                    "token": "a",
+                    "id": 1260
+                },
+                {
+                    "token": "time",
+                    "id": 2007
+                }
+            ]
+        }
+    }
+}
